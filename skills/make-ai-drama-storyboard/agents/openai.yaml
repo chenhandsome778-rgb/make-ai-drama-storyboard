@@ -1,0 +1,6 @@
+interface:
+  display_name: "AI 短剧分镜包"
+  short_description: "把选题卡或短剧本整理成角色设定表、8 镜分镜表与首帧/视频提示词"
+  default_prompt: "用 $make-ai-drama-storyboard 把下面的选题卡或短剧本整理成 AI 短剧分镜包。"
+policy:
+  allow_implicit_invocation: true
